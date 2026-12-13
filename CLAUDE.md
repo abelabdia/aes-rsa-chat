@@ -1,7 +1,0 @@
-Continue development of my project in C:\Users\MSI\PycharmProjects\pythonProject\venv\AES. First inspect the source files and current build configuration; don’t assume generated files under build are the source of truth. Explain the existing structure and ask me what feature or fix I want before making broad changes.
-
-The main app is a Flet secure-chat UI in main.py. The networking/protocol code is in secure_node.py, and the custom AES/RSA implementation is in crypto_lib.py. There are also older/alternate Tkinter and CLI apps in chat_app.py, chat_cli.py, and AES.py; identify which entry point is intended before changing them.
-
-Recent build work pinned Flet to 0.28.3 and its audio plugins to 0.1.0 in pyproject.toml to address an Android Flutter API mismatch. Recorder dependency overrides were added afterward, but have not been verified by another build. The last known Android build failed compiling record_linux; investigate the dependency constraints and build output before changing pins. Don’t edit generated Flutter files as the permanent fix. A Windows bundle ZIP exists at AES-Windows.zip; no successful APK is confirmed.
-
-Treat the cryptography as a prototype until reviewed: it uses custom AES/RSA code and AES-CBC with HMAC. Verify protocol assumptions and security properties rather than describing it as production-secure. Keep changes focused, preserve existing behavior, and run a relevant test/build after each fix.
