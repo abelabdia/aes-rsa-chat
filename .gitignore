@@ -1,0 +1,32 @@
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Build outputs & packaging artifacts
+build/
+dist/
+dist-apk/
+*.apk
+*.aab
+*.zip
+
+# Local runtime state & private device identity keys
+storage/
+identity.json
+*.pem
+*.key
+*.jks
+*.keystore
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE / OS metadata
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db

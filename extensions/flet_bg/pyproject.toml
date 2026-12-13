@@ -1,0 +1,18 @@
+[project]
+name = "flet-bg"
+version = "0.1.0"
+description = "Android background connection + notifications for the AES secure chat (Flet extension)"
+requires-python = ">=3.9"
+dependencies = ["flet>=0.28.3,<0.29"]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+# Ship the Flutter package as top-level "flutter/flet_bg/..." files in the wheel:
+# that is where `flet build` looks for an extension's Dart/Kotlin code.
+[tool.setuptools.package-data]
+"flutter.flet_bg" = ["**/*"]

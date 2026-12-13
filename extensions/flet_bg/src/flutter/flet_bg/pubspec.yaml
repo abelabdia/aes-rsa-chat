@@ -1,0 +1,20 @@
+name: flet_bg
+description: Keeps the AES secure chat connected in the background on Android and shows message notifications.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: '>=3.2.3 <4.0.0'
+  flutter: '>=3.16.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flet: ^0.25.2
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.aeschat.flet_bg
+        pluginClass: FletBgPlugin
