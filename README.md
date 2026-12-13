@@ -4,6 +4,13 @@ Peer-to-peer encrypted chat app for **Android** and **Windows**, built with **Fl
 
 > **Prototype notice:** This project implements custom AES/RSA cryptography for learning and experimentation (`crypto_lib.py`). It is **not** audited or hardened for production security (e.g., side-channel/timing attacks).
 
+## Download
+
+Prebuilt binaries are available on the [Releases page](https://github.com/abelabdia/aes-rsa-chat/releases/latest):
+
+- **Android (`.apk`):** Download the latest APK (e.g. `AES-0.5.7.apk`) from [Releases](https://github.com/abelabdia/aes-rsa-chat/releases/latest) and install it on your device (requires Android 6.0 / API 23+).
+- **Windows:** Download the latest Windows release archive from [Releases](https://github.com/abelabdia/aes-rsa-chat/releases/latest), extract it, and run the app.
+
 ## Features
 
 - **Hybrid encryption:** RSA-OAEP key exchange (`P` / `S` frames) wraps an AES-128 / 192 / 256 session key used for Encrypt-then-MAC (`AES-CBC` + `HMAC-SHA256`).
